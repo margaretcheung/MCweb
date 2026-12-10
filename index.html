@@ -131,38 +131,36 @@
     <!-- 主內容區 -->
     <main class="w-full max-w-lg px-5 py-4 flex-1 flex flex-col items-center z-10">
 
-        <!-- 專輯封面與黑膠視覺呈現 -->
+       <!-- 專輯封面與黑膠視覺呈現 -->
         <section class="w-full flex flex-col items-center text-center mt-2 mb-7">
             <div class="relative w-56 h-56 sm:w-64 sm:h-64 mb-6 group flex items-center justify-center">
+        
                 <!-- 背後露出的旋轉黑膠唱片 -->
                 <div class="absolute -right-5 w-48 h-48 sm:w-56 sm:h-56 rounded-full vinyl-grooves shadow-2xl border border-white/10 flex items-center justify-center animate-spin-slow opacity-90 group-hover:translate-x-2 transition-transform duration-500">
                     <div class="w-16 h-16 rounded-full bg-gradient-to-br from-gold-400 to-amber-700 border-4 border-neutral-900 flex items-center justify-center">
                         <div class="w-3 h-3 rounded-full bg-neutral-950"></div>
                     </div>
                 </div>
-
-                <!-- 專輯主封面卡片 -->
-                <div class="relative w-52 h-52 sm:w-60 sm:h-60 rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.85)] border border-gold-400/30 bg-gradient-to-br from-[#1f222e] via-[#13151d] to-[#0a0b0e] flex flex-col justify-between p-5 text-left">
-
-                    <!-- Album Artwork -->
+        
+                <!-- 專輯主封面 -->
+                <div class="relative w-52 h-52 sm:w-60 sm:h-60 rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.85)] border border-gold-400/30">
+        
+                    <!-- Album Image -->
                     <img
-                        src="1.jpg"
-                        alt="Album Cover"
+                        src="./1.jpg"
+                        alt="Directions Album Cover"
                         class="absolute inset-0 w-full h-full object-cover"
-                    />
-                
-                    <!-- Optional dark overlay -->
-                    <div class="absolute inset-0 bg-black/40"></div>
-                
-                    <!-- Content -->
-                    <div class="relative z-10">
-                        <h3 class="text-white text-xl font-bold">Directions</h3>
-                    </div>
-                
-                </div>
-                    <div class="flex items-center justify-between z-10">
-                        <span class="text-[10px] tracking-[0.25em] uppercase text-gold-400/90 font-semibold">New Century</span>
-                        <!-- 動態音頻律動條 -->
+                    >
+        
+                    <!-- Overlay -->
+                    <div class="absolute inset-0 bg-black/35"></div>
+        
+                    <!-- Top Bar -->
+                    <div class="absolute top-0 left-0 right-0 p-4 flex items-center justify-between z-10">
+                        <span class="text-[10px] tracking-[0.25em] uppercase text-gold-400 font-semibold">
+                            New Century
+                        </span>
+        
                         <div class="flex items-end gap-1 h-5" title="Now Streaming">
                             <span class="eq-bar"></span>
                             <span class="eq-bar"></span>
@@ -171,21 +169,32 @@
                             <span class="eq-bar"></span>
                         </div>
                     </div>
-
-                    <div class="z-10 my-auto">
-                        <p class="text-xs tracking-[0.2em] text-gray-400 uppercase mb-1">Margaret Cheung</p>
-                        <h2 class="font-serif italic text-3xl sm:text-4xl font-bold tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-amber-100 via-gold-400 to-amber-200 drop-shadow">
+        
+                    <!-- Center Content -->
+                    <div class="absolute inset-0 flex flex-col justify-center items-center text-center z-10 px-4">
+                        <p class="text-xs tracking-[0.2em] text-gray-300 uppercase mb-1">
+                            Margaret Cheung
+                        </p>
+        
+                        <h2 class="font-serif italic text-3xl sm:text-4xl font-bold text-white drop-shadow-lg">
                             Directions
                         </h2>
-                        <p class="text-sm font-medium text-gray-300 tracking-widest mt-1">張國穎</p>
+        
+                        <p class="text-sm text-gray-200 tracking-widest mt-1">
+                            張國穎
+                        </p>
                     </div>
-
-                    <div class="flex items-center justify-between text-[10px] text-gray-400 tracking-wider border-t border-white/10 pt-2.5 z-10">
+        
+                    <!-- Bottom Bar -->
+                    <div class="absolute bottom-0 left-0 right-0 p-3 flex items-center justify-between text-[10px] text-gray-300 border-t border-white/10 z-10">
                         <span>AUDIOPHILE EDITION</span>
                         <span>2024</span>
                     </div>
+        
                 </div>
+        
             </div>
+        </section>
 
             <!-- 專輯標題與發行資訊 -->
             <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">
