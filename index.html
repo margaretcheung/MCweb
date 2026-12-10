@@ -157,9 +157,6 @@
         
                     <!-- Top Bar -->
                     <div class="absolute top-0 left-0 right-0 p-4 flex items-center justify-between z-10">
-                        <span class="text-[10px] tracking-[0.25em] uppercase text-gold-400 font-semibold">
-                            New Century
-                        </span>
         
                         <div class="flex items-end gap-1 h-5" title="Now Streaming">
                             <span class="eq-bar"></span>
@@ -169,40 +166,11 @@
                             <span class="eq-bar"></span>
                         </div>
                     </div>
-        
-                    <!-- Center Content -->
-                    <div class="absolute inset-0 flex flex-col justify-center items-center text-center z-10 px-4">
-                        <p class="text-xs tracking-[0.2em] text-gray-300 uppercase mb-1">
-                            Margaret Cheung
-                        </p>
-        
-                        <h2 class="font-serif italic text-3xl sm:text-4xl font-bold text-white drop-shadow-lg">
-                            Directions
-                        </h2>
-        
-                        <p class="text-sm text-gray-200 tracking-widest mt-1">
-                            張國穎
-                        </p>
-                    </div>
-        
-                    <!-- Bottom Bar -->
-                    <div class="absolute bottom-0 left-0 right-0 p-3 flex items-center justify-between text-[10px] text-gray-300 border-t border-white/10 z-10">
-                        <span>AUDIOPHILE EDITION</span>
-                        <span>2024</span>
-                    </div>
-        
                 </div>
         
             </div>
         </section>
 
-            <!-- 專輯標題與發行資訊 -->
-            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">
-                張國穎 <span class="font-serif italic text-gold-400 font-semibold">《Directions》</span>
-            </h1>
-            <p class="text-sm text-gray-400 mt-1.5 font-light">
-                Margaret Cheung · 2024 個人發燒專輯 · New Century Workshop
-            </p>
 
             <!-- 曲目與試聽快捷按鈕列 -->
             <div class="flex flex-wrap items-center justify-center gap-2.5 mt-4">
@@ -602,7 +570,6 @@
                 isEditMode = false;
                 editorPanel.classList.add('hidden');
                 editModeBadge.classList.add('hidden');
-                toggleEditModeBtn.textContent = '站長工具：編輯/貼上平台精準連結';
                 renderPlatforms();
                 showToast('已更新並儲存所有平台連結！');
             });
